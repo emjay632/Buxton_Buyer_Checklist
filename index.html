@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)file:///C:/Users/ejohnson/Downloads/Buxton_Buyer_Checklist_Interactive_1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buxton — Buyer Criteria Checklist</title>
+<style>
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url(data:font/otf;base64,T1RUTwAOAIAAAwBgQkFTRYsKlLEAAOxUAAAAOkNGRiDC1xSDAAAOlAAA3b5EU0lHVVdViwADUlQAAAAoR1BPU0O0HvoAAOyQAABTaEdTVUJXrzIMAAE/+AAAD7ZPUy8yYfdqaQAAAVAAAABgY21hcFcBoBEAAAioAAAFymhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7CiAgZm9udC13ZWlnaHQ6IDQwMDsKICBmb250LXN0eWxlOiBub3JtYWw7Cn0K) format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url(data:font/otf;base64,T1RUTwAOAIAAAwBgQkFTRYsKlLEAAPdAAAAAOkNGRiCk0kMcAAAPNAAA6AlEU0lHVVdViwADiAgAAAAoR1BPU4v9L8cAAPd8AABSxkdTVULzFu8RAAFKRAAAERT5PUy8yYfhqdgAAAVAAAABgY21hcF4CproAAAlIAAAFymhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7CiAgZm9udC13ZWlnaHQ6IDQwMDsKICBmb250LXN0eWxlOiBpdGFsaWM7Cn0K) format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Founders Grotesk';
+  src: url(data:font/otf;base64,T1RUTwAOAIAAAwBgQkFTRYsKlLEAAPaIAAAAOkNGRiDftj1vAAAPUAAA5zdEU0lHVVdViwADXLgAAAAoR1BPU0lpIawAAPbEAABTaEdTVUJXrzIMAAFKLAAAD7ZPUy8yYl1rPwAAAVAAAABgY21hcFcBoBEAAAlkAAAFymhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7CiAgZm9udC13ZWlnaHQ6IDYwMDsKICBmb250LXN0eWxlOiBub3JtYWw7Cn0K) format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+:root{
+  --off-black: #2D2A2B;
+  --off-white: #E9EBE8;
+  --pure-white: #FFFFFF;
+  --mid-grey: #706C68;
+  --line: rgba(45,42,43,0.16);
+  --line-strong: rgba(45,42,43,0.55);
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:'Founders Grotesk', Arial, sans-serif;
+  background: var(--off-white);
+  color: var(--off-black);
+  -webkit-font-smoothing:antialiased;
+}
+
+.page{
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 40px 90px;
+  background: var(--pure-white);
+  min-height: 100vh;
+}
+
+.header{
+  display:flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1.5px solid var(--off-black);
+  padding-bottom: 14px;
+  margin-bottom: 34px;
+}
+.wordmark{
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.progress-label{
+  font-size: 13px;
+  color: var(--mid-grey);
+  letter-spacing: 0.02em;
+}
+
+h1{
+  font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+.subtitle{
+  font-style: italic;
+  color: var(--mid-grey);
+  font-size: 15px;
+  margin: 0 0 22px;
+}
+.intro{
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--off-black);
+  margin: 0 0 30px;
+  max-width: 640px;
+}
+
+.progress-track{
+  height: 3px;
+  background: var(--line);
+  margin-bottom: 34px;
+  position: relative;
+  overflow:hidden;
+}
+.progress-fill{
+  height: 100%;
+  width: 0%;
+  background: var(--off-black);
+  transition: width 0.35s ease;
+}
+
+.namefields{
+  display:flex;
+  gap: 40px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.field{
+  flex: 1;
+  min-width: 200px;
+}
+.field label, .fieldline label{
+  display:block;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+.field input, .fieldline input{
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--line-strong);
+  background: transparent;
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--off-black);
+  padding: 4px 2px 8px;
+  outline: none;
+}
+.field input:focus, .fieldline input:focus{
+  border-bottom-color: var(--off-black);
+}
+.fieldline{
+  margin: 0 0 18px;
+}
+
+section.block{
+  margin-top: 40px;
+}
+.sec-heading{
+  display:flex;
+  align-items:baseline;
+  gap: 10px;
+  border-bottom: 1px solid var(--off-black);
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+.sec-num{
+  color: var(--mid-grey);
+  font-weight: 600;
+  font-size: 15px;
+}
+.sec-title{
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+}
+
+.note{
+  font-size: 13.5px;
+  color: var(--mid-grey);
+  margin: 0 0 14px;
+}
+.sublabel{
+  font-weight: 600;
+  font-size: 13.5px;
+  margin: 18px 0 8px;
+}
+
+.item{
+  display:flex;
+  align-items:flex-start;
+  gap: 12px;
+  padding: 7px 2px;
+  cursor:pointer;
+  border-radius: 3px;
+  transition: background 0.15s ease;
+}
+.item:hover{
+  background: rgba(45,42,43,0.04);
+}
+.box{
+  flex: none;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid var(--off-black);
+  margin-top: 2px;
+  position: relative;
+}
+.box svg{
+  position:absolute;
+  top:50%; left:50%;
+  transform: translate(-50%,-50%) scale(0);
+  transition: transform 0.15s ease;
+}
+.item.checked .box{
+  background: var(--off-black);
+}
+.item.checked .box svg{
+  transform: translate(-50%,-50%) scale(1);
+}
+.item.checked .item-text{
+  color: var(--mid-grey);
+  text-decoration: line-through;
+  text-decoration-color: rgba(112,108,104,0.6);
+}
+.item-text{
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+
+.freetext-row{
+  display:flex;
+  align-items:flex-start;
+  gap: 12px;
+  padding: 7px 2px;
+}
+.freetext-row .box{
+  visibility:hidden;
+}
+.freetext-row input{
+  flex:1;
+  border:none;
+  border-bottom: 1px dashed var(--line-strong);
+  background:transparent;
+  font-family:inherit;
+  font-size: 14.5px;
+  color: var(--off-black);
+  padding: 2px 2px 6px;
+  outline:none;
+}
+.freetext-row input:focus{
+  border-bottom-color: var(--off-black);
+}
+
+.disclaimer{
+  font-style: italic;
+  font-size: 12.5px;
+  color: var(--mid-grey);
+  margin-top: 44px;
+  line-height:1.5;
+}
+
+.footer{
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid var(--off-black);
+  display:flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--mid-grey);
+}
+.footer .center{
+  flex:1;
+  text-align:center;
+}
+.footer .right{
+  text-align:right;
+}
+
+.toolbar{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--off-white);
+  padding: 10px 0 16px;
+  display:flex;
+  justify-content:flex-end;
+  gap: 10px;
+}
+.btn{
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 9px 16px;
+  border: 1px solid var(--off-black);
+  background: transparent;
+  color: var(--off-black);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.btn:hover{
+  background: var(--off-black);
+  color: var(--pure-white);
+}
+.btn.primary{
+  background: var(--off-black);
+  color: var(--pure-white);
+}
+.btn.primary:hover{
+  opacity:0.85;
+  background: var(--off-black);
+}
+
+@media print{
+  .toolbar{ display:none; }
+  body{ background: var(--pure-white); }
+  .page{ box-shadow:none; padding: 0; max-width:none; }
+  .item:hover{ background:none; }
+}
+
+@media (max-width: 640px){
+  .page{ padding: 32px 20px 70px; }
+  h1{ font-size: 26px; }
+  .namefields{ flex-direction: column; gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="toolbar">
+    <button class="btn" id="resetBtn">Reset</button>
+    <button class="btn primary" id="printBtn">Save / Print</button>
+  </div>
+
+  <div class="header">
+    <div class="wordmark">buxton</div>
+    <div class="progress-label"><span id="progressText">0 of 41</span> complete</div>
+  </div>
+
+  <h1>Buyer Criteria Checklist</h1>
+  <p class="subtitle">Victoria, Australia — for prospective buyers</p>
+  <p class="intro">Use this checklist to define your search brief before you start inspecting. A clear brief helps you move faster, avoid emotional over-reach at auction, and gives your Buxton agent essential information.</p>
+
+  <div class="progress-track"><div class="progress-fill" id="progressFill" style="width: 0%;"></div></div>
+
+  <div class="namefields">
+    <div class="field"><label>Name(s)</label><input type="text" data-key="name"></div>
+    <div class="field"><label>Date</label><input type="text" data-key="date"></div>
+  </div>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">1</span><span class="sec-title">Budget &amp; Finance</span></div>
+    <div class="fieldline"><label>Maximum purchase price</label><input type="text" data-key="maxprice"></div>
+    <div class="fieldline"><label>Pre-approved finance amount</label><input type="text" data-key="preapproval"></div>
+    <div class="item" data-id="c1"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 1</div></div>
+    <div class="item" data-id="c2"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 2</div></div>
+    <div class="item" data-id="c3"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 3</div></div>
+    <div class="item" data-id="c4"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 4</div></div>
+    <div class="item" data-id="c5"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 5</div></div>
+    <div class="item" data-id="c6"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Budget & Finance - Item 6</div></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">2</span><span class="sec-title">Location</span></div>
+    <div class="fieldline"><label>Preferred suburb(s) — first choice</label><input type="text" data-key="suburb1"></div>
+    <div class="fieldline"><label>Preferred suburb(s) — alternatives</label><input type="text" data-key="suburb2"></div>
+    <div class="fieldline"><label>Suburbs to avoid</label><input type="text" data-key="suburbavoid"></div>
+    <div class="item" data-id="c7"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Location - Item 1</div></div>
+    <div class="item" data-id="c8"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Location - Item 2</div></div>
+    <div class="item" data-id="c9"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Location - Item 3</div></div>
+    <div class="item" data-id="c10"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Location - Item 4</div></div>
+    <div class="item" data-id="c11"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Location - Item 5</div></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">3</span><span class="sec-title">Property Type &amp; Specification</span></div>
+    <div class="item" data-id="c12"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Type - Item 1</div></div>
+    <div class="item" data-id="c13"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Type - Item 2</div></div>
+    <div class="item" data-id="c14"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Type - Item 3</div></div>
+    <div class="item" data-id="c15"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Type - Item 4</div></div>
+    <div class="item" data-id="c16"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Type - Item 5</div></div>
+    <div class="fieldline"><label>Minimum bedrooms</label><input type="text" data-key="bedrooms"></div>
+    <div class="fieldline"><label>Minimum bathrooms</label><input type="text" data-key="bathrooms"></div>
+    <div class="fieldline"><label>Car spaces required</label><input type="text" data-key="carspaces"></div>
+    <div class="item" data-id="c17"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 1</div></div>
+    <div class="item" data-id="c18"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 2</div></div>
+    <div class="item" data-id="c19"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 3</div></div>
+    <div class="item" data-id="c20"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 4</div></div>
+    <div class="item" data-id="c21"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 5</div></div>
+    <div class="item" data-id="c22"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Property Spec - Item 6</div></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">4</span><span class="sec-title">Must-Haves vs Nice-to-Haves</span></div>
+    <div class="sublabel">Must-haves (non-negotiable)</div>
+    <div class="freetext-row"><div class="box"></div><input type="text" placeholder="e.g. north-facing living area" data-key="must1"></div>
+    <div class="freetext-row"><div class="box"></div><input type="text" placeholder="" data-key="must2"></div>
+    <div class="freetext-row"><div class="box"></div><input type="text" placeholder="" data-key="must3"></div>
+    <div class="sublabel">Nice-to-haves (flexible)</div>
+    <div class="freetext-row"><div class="box"></div><input type="text" placeholder="e.g. home office, pool" data-key="nice1"></div>
+    <div class="freetext-row"><div class="box"></div><input type="text" placeholder="" data-key="nice2"></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">5</span><span class="sec-title">Deal Breakers</span></div>
+    <div class="item" data-id="c23"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 1</div></div>
+    <div class="item" data-id="c24"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 2</div></div>
+    <div class="item" data-id="c25"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 3</div></div>
+    <div class="item" data-id="c26"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 4</div></div>
+    <div class="item" data-id="c27"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 5</div></div>
+    <div class="item" data-id="c28"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 6</div></div>
+    <div class="item" data-id="c29"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Deal Breaker - Item 7</div></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">6</span><span class="sec-title">Due Diligence (Victoria-Specific)</span></div>
+    <p class="note">Complete before signing a contract or bidding at auction.</p>
+    <div class="item" data-id="c30"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 1</div></div>
+    <div class="item" data-id="c31"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 2</div></div>
+    <div class="item" data-id="c32"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 3</div></div>
+    <div class="item" data-id="c33"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 4</div></div>
+    <div class="item" data-id="c34"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 5</div></div>
+    <div class="item" data-id="c35"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 6</div></div>
+    <div class="item" data-id="c36"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 7</div></div>
+    <div class="item" data-id="c37"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 8</div></div>
+    <div class="item" data-id="c38"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Due Diligence - Item 9</div></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-heading"><span class="sec-num">7</span><span class="sec-title">Timeline &amp; Next Steps</span></div>
+    <div class="fieldline"><label>Target settlement date</label><input type="text" data-key="settlement"></div>
+    <div class="fieldline"><label>Ideal move-in date</label><input type="text" data-key="movein"></div>
+    <div class="item" data-id="c39"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Timeline - Item 1</div></div>
+    <div class="item" data-id="c40"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Timeline - Item 2</div></div>
+    <div class="item" data-id="c41"><div class="box"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.5L4 7.5L10 1" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="item-text">Timeline - Item 3</div></div>
+  </section>
+
+  <p class="disclaimer">This checklist is a general guide only and does not constitute legal or financial advice. Please seek advice from a licensed conveyancer, solicitor, or financial adviser before making any property decisions.</p>
+
+  <div class="footer">
+    <div class="left">buxton.com.au<br>@buxtonrealestategroup</div>
+    <div class="center">Real Estate For Lives in Progress</div>
+    <div class="right">Est.<br>1861</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const STORAGE_KEY = 'buxton-buyer-checklist-v1';
+  const items = Array.from(document.querySelectorAll('.item[data-id]'));
+  const inputs = Array.from(document.querySelectorAll('input[data-key]'));
+
+  function loadState(){
+    try{
+      return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+    }catch(e){ return {}; }
+  }
+  function saveState(state){
+    try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch(e){}
+  }
+
+  let state = loadState();
+
+  function updateProgress(){
+    const checkedCount = items.filter(i => i.classList.contains('checked')).length;
+    document.getElementById('progressText').textContent = checkedCount + ' of ' + items.length;
+    document.getElementById('progressFill').style.width = (items.length ? (checkedCount/items.length*100) : 0) + '%';
+  }
+
+  items.forEach(item => {
+    const id = item.getAttribute('data-id');
+    if(state.checks && state.checks[id]) item.classList.add('checked');
+    item.addEventListener('click', () => {
+      item.classList.toggle('checked');
+      if(!state.checks) state.checks = {};
+      state.checks[id] = item.classList.contains('checked');
+      saveState(state);
+      updateProgress();
+    });
+  });
+
+  inputs.forEach(inp => {
+    const key = inp.getAttribute('data-key');
+    if(state.fields && state.fields[key] !== undefined) inp.value = state.fields[key];
+    inp.addEventListener('input', () => {
+      if(!state.fields) state.fields = {};
+      state.fields[key] = inp.value;
+      saveState(state);
+    });
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    if(!confirm('Clear all checkboxes and fields on this checklist?')) return;
+    localStorage.removeItem(STORAGE_KEY);
+    items.forEach(i => i.classList.remove('checked'));
+    inputs.forEach(i => i.value = '');
+    updateProgress();
+  });
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+  updateProgress();
+})();
+</script>
+
+
+
+</body></html>
